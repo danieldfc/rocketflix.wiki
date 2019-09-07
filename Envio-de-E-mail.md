@@ -34,7 +34,7 @@ Configuramos os dados sobre o e-mail que será enviado. Para isso, criaremos uma
 ```js
 const mailOptions = {
   from: 'no-reply@***.com',
-  to: 'destinatario@gmail.com',
+  to: 'destinatario@address.com',
   subject: 'E-mail enviado usando Node!',
   text: 'Confirmação de e-mail, você solicitou? ;)'
 };
@@ -59,7 +59,7 @@ Podemos configurar múltiplos destinatários em um único envio, basta separá-l
 ```js
 const mailOptions = {
   …,
-  to: 'destinatario@yahoo.com, 'destinatario2@yahoo.com, 'destinatario3@yahoo.com',
+  to: 'destinatario@address.com, 'destinatario2@address.com, 'destinatario3@address.com',
 };
 ```
 
