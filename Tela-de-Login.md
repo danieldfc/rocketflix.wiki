@@ -1,5 +1,7 @@
-Seguir padronização de cores preto roxo branco.
+Estado atual: Tela em branco
 
-tela responsiva. 
+**Cores:** #7159c1 e #FFF
 
-Estado atual: ta em branco
+Autorização via token: Sim, mas ainda não feita.
+
+`seguir padrão utilizado para melhor autonomia`
