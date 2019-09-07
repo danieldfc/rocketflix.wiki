@@ -1,1 +1,4 @@
-Welcome to the rocketflix wiki!
+Seguir padronização de cores preto roxo branco.
+
+
+tela responsiva. 
